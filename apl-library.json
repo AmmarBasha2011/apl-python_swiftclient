@@ -1,0 +1,20 @@
+{
+  "name": "python_swiftclient",
+  "package": "python-swiftclient",
+  "version": "1.0.0",
+  "title": "مكتبة python_swiftclient — مكتبة swiftclient للغة APL للغة APL",
+  "description": "مكتبة swiftclient للغة APL. كلمات عربية للغة APL تلف حزمة swiftclient.",
+  "entry": "python_swiftclient_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "python-swiftclient"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "python_swiftclient"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-python_swiftclient"
+}
